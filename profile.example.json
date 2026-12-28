@@ -1,0 +1,128 @@
+{
+  "name": "Example Candidate",
+  "contact": "Example City | candidate@example.com",
+  "jobs": [
+    {
+      "title": "Example position",
+      "company": "Example Employer",
+      "dates": "January 2020 – March 2021",
+      "bullets": [
+        "Describe an actual responsibility.",
+        "Describe the outcome with supporting evidence."
+      ]
+    }
+  ],
+  "sections": {
+    "PROJECT HIGHLIGHT": [
+      "Add a relevant project."
+    ],
+    "EDUCATION": [
+      "Verified education only."
+    ],
+    "CERTIFICATIONS & TRAINING": [
+      "Distinguish active credentials from training."
+    ]
+  },
+  "roles": {
+    "Helpdesk": {
+      "title": "IT Support Specialist | Help Desk and Desktop Support",
+      "summary": "Replace with supported achievements relevant to this role.",
+      "skills": [
+        [
+          "Skills",
+          "List only verified skills for this position."
+        ]
+      ]
+    },
+    "Bilingual": {
+      "title": "Bilingual Technical Support | French and English",
+      "summary": "Replace with supported achievements relevant to this role.",
+      "skills": [
+        [
+          "Skills",
+          "List only verified skills for this position."
+        ]
+      ]
+    },
+    "Network": {
+      "title": "Network Support | Administration and Junior Network Engineering",
+      "summary": "Replace with supported achievements relevant to this role.",
+      "skills": [
+        [
+          "Skills",
+          "List only verified skills for this position."
+        ]
+      ]
+    },
+    "NOC": {
+      "title": "Network Operations | NOC and Infrastructure Support",
+      "summary": "Replace with supported achievements relevant to this role.",
+      "skills": [
+        [
+          "Skills",
+          "List only verified skills for this position."
+        ]
+      ]
+    },
+    "SOC": {
+      "title": "IT Security | SOC Support and Incident Response",
+      "summary": "Replace with supported achievements relevant to this role.",
+      "skills": [
+        [
+          "Skills",
+          "List only verified skills for this position."
+        ]
+      ]
+    },
+    "ICAT": {
+      "title": "Project Coordinator | ICAT and Technology Infrastructure",
+      "summary": "Replace with supported achievements relevant to this role.",
+      "skills": [
+        [
+          "Skills",
+          "List only verified skills for this position."
+        ]
+      ]
+    },
+    "Field": {
+      "title": "Field Service Technician | Data Centre and Structured Cabling",
+      "summary": "Replace with supported achievements relevant to this role.",
+      "skills": [
+        [
+          "Skills",
+          "List only verified skills for this position."
+        ]
+      ]
+    },
+    "Dispatch": {
+      "title": "Emergency Communications | Dispatch Support and Customer Service",
+      "summary": "Replace with supported achievements relevant to this role.",
+      "skills": [
+        [
+          "Skills",
+          "List only verified skills for this position."
+        ]
+      ]
+    },
+    "Operations": {
+      "title": "Field Operations | Transit, Municipal and Utility Services",
+      "summary": "Replace with supported achievements relevant to this role.",
+      "skills": [
+        [
+          "Skills",
+          "List only verified skills for this position."
+        ]
+      ]
+    },
+    "Systems": {
+      "title": "Electronic Security Systems | CCTV, Access Control and Network Cabling",
+      "summary": "Replace with supported achievements relevant to this role.",
+      "skills": [
+        [
+          "Skills",
+          "List only verified skills for this position."
+        ]
+      ]
+    }
+  }
+}

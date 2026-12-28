@@ -1,0 +1,17 @@
+private/
+results/
+drafts/
+Base-Resumes/
+*.pdf
+*.csv
+*.png
+*.lnk
+*.env
+.env*
+.venv/
+__pycache__/
+*.pyc
+cv.md
+form-answers.md
+profile.json
+automation.toml
