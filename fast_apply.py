@@ -47,6 +47,7 @@ def summary():
  print('Paired outcomes',len(elapsed),'median seconds',round(statistics.median(elapsed),1) if elapsed else 'n/a')
  a=read(D/'applications.csv');print('Current',len(a),'unique',len({(x['Employer'],x['ID']) for x in a}))
 def prepare(run,job,base,employer,code,link,title):
+ if base.lower()=='bilingual' or re.search(r'\b(?:bi[- ]?lingu\w*|french|fran[cç]ais)\b',title,re.I):raise ValueError('Excluded language-specific vacancy')
  status=check(employer,code,link,title)
  if not status.startswith('No exact'):raise ValueError(status)
  import pypdf

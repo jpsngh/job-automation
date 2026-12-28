@@ -51,9 +51,15 @@ def main():
  F.mkdir(exist_ok=True)
  required=[data['name'],data['contact']]+[j['dates'] for j in data['jobs']]
  manifest=dict(required=required,sources={'private/profile.json':digest(src)},files={})
+ if (R/'private/template.pdf').exists():
+  manifest['sources']['private/template.pdf']=digest(R/'private/template.pdf')
  for key,role in data['roles'].items():
   out=F/('Resume_'+slug(key)+'.pdf')
-  build(data,role,out)
+  if key.lower()=='bilingual':continue
+  if (R/'private/template.pdf').exists():
+   from OriginalLayout import render
+   render(R/'private/template.pdf',out,role['summary'],data.get('phone',''))
+  else:build(data,role,out)
   doc=pypdf.PdfReader(out)
   if len(doc.pages)!=1 or not all(v in doc.pages[0].extract_text() for v in required):raise ValueError(key)
   with pypdfium2.PdfDocument(str(out)) as rendered:

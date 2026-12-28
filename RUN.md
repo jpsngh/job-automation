@@ -10,3 +10,5 @@ Job ID,Review status,Title,Company,Requisition ID,Employment type,Location,Remot
 ~~~
 
 Match Company and Requisition ID exactly to tracker Employer and ID. Escape spreadsheet formula prefixes. Verify all form details and selected attachments before any separately authorized submission. Use the correct email, never submit twice, and stop if local logging fails. Use the agent's approved browser integration and observe platform rules. Keep sensitive answers local.
+
+Read [Python-first.md](Python-first.md) and run python -X utf8 discover_jobs.py before browser searches. This step does not authorize submissions.
